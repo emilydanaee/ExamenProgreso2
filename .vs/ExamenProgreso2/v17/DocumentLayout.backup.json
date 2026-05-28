@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\Documents\\Programacion4\\ExamenProgreso2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD1D8BD-3625-47E0-B5CC-CCD78CEDA426}|ExamenProgreso2\\ExamenProgreso2.csproj|c:\\users\\acer\\documents\\programacion4\\examenprogreso2\\examenprogreso2\\views\\pokemon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAD1D8BD-3625-47E0-B5CC-CCD78CEDA426}|ExamenProgreso2\\ExamenProgreso2.csproj|solutionrelative:examenprogreso2\\views\\pokemon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD1D8BD-3625-47E0-B5CC-CCD78CEDA426}|ExamenProgreso2\\ExamenProgreso2.csproj|c:\\users\\acer\\documents\\programacion4\\examenprogreso2\\examenprogreso2\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD1D8BD-3625-47E0-B5CC-CCD78CEDA426}|ExamenProgreso2\\ExamenProgreso2.csproj|solutionrelative:examenprogreso2\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD1D8BD-3625-47E0-B5CC-CCD78CEDA426}|ExamenProgreso2\\ExamenProgreso2.csproj|c:\\users\\acer\\documents\\programacion4\\examenprogreso2\\examenprogreso2\\controllers\\pokemoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD1D8BD-3625-47E0-B5CC-CCD78CEDA426}|ExamenProgreso2\\ExamenProgreso2.csproj|solutionrelative:examenprogreso2\\controllers\\pokemoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD1D8BD-3625-47E0-B5CC-CCD78CEDA426}|ExamenProgreso2\\ExamenProgreso2.csproj|c:\\users\\acer\\documents\\programacion4\\examenprogreso2\\examenprogreso2\\services\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD1D8BD-3625-47E0-B5CC-CCD78CEDA426}|ExamenProgreso2\\ExamenProgreso2.csproj|solutionrelative:examenprogreso2\\services\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD1D8BD-3625-47E0-B5CC-CCD78CEDA426}|ExamenProgreso2\\ExamenProgreso2.csproj|c:\\users\\acer\\documents\\programacion4\\examenprogreso2\\examenprogreso2\\models\\pokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD1D8BD-3625-47E0-B5CC-CCD78CEDA426}|ExamenProgreso2\\ExamenProgreso2.csproj|solutionrelative:examenprogreso2\\models\\pokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD1D8BD-3625-47E0-B5CC-CCD78CEDA426}|ExamenProgreso2\\ExamenProgreso2.csproj|c:\\users\\acer\\documents\\programacion4\\examenprogreso2\\examenprogreso2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD1D8BD-3625-47E0-B5CC-CCD78CEDA426}|ExamenProgreso2\\ExamenProgreso2.csproj|solutionrelative:examenprogreso2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\Programacion4\\ExamenProgreso2\\ExamenProgreso2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ExamenProgreso2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\Programacion4\\ExamenProgreso2\\ExamenProgreso2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ExamenProgreso2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T12:44:20.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\Programacion4\\ExamenProgreso2\\ExamenProgreso2\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "ExamenProgreso2\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\Programacion4\\ExamenProgreso2\\ExamenProgreso2\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "ExamenProgreso2\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T12:40:03.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\Programacion4\\ExamenProgreso2\\ExamenProgreso2\\Views\\Pokemon\\Index.cshtml",
+              "RelativeDocumentMoniker": "ExamenProgreso2\\Views\\Pokemon\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\Programacion4\\ExamenProgreso2\\ExamenProgreso2\\Views\\Pokemon\\Index.cshtml",
+              "RelativeToolTip": "ExamenProgreso2\\Views\\Pokemon\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T12:39:59.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PokemonController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\Programacion4\\ExamenProgreso2\\ExamenProgreso2\\Controllers\\PokemonController.cs",
+              "RelativeDocumentMoniker": "ExamenProgreso2\\Controllers\\PokemonController.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\Programacion4\\ExamenProgreso2\\ExamenProgreso2\\Controllers\\PokemonController.cs",
+              "RelativeToolTip": "ExamenProgreso2\\Controllers\\PokemonController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T12:37:23.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Services.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\Programacion4\\ExamenProgreso2\\ExamenProgreso2\\Services\\Services.cs",
+              "RelativeDocumentMoniker": "ExamenProgreso2\\Services\\Services.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\Programacion4\\ExamenProgreso2\\ExamenProgreso2\\Services\\Services.cs",
+              "RelativeToolTip": "ExamenProgreso2\\Services\\Services.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T12:36:16.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pokemon.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\Programacion4\\ExamenProgreso2\\ExamenProgreso2\\Models\\Pokemon.cs",
+              "RelativeDocumentMoniker": "ExamenProgreso2\\Models\\Pokemon.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\Programacion4\\ExamenProgreso2\\ExamenProgreso2\\Models\\Pokemon.cs",
+              "RelativeToolTip": "ExamenProgreso2\\Models\\Pokemon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T12:32:43.472Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

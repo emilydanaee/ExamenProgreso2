@@ -1,0 +1,55 @@
+﻿@model ExamenProgreso2.Models.Pokemon
+
+@{
+    ViewBag.Title = "Pokemon";
+}
+
+<h2>Buscar Pokémon</h2>
+
+<form method="get">
+
+    <input type="text"
+           name="nombre"
+           placeholder="Ingrese nombre Pokémon" />
+
+    <button type="submit">
+        Buscar
+    </button>
+
+</form>
+
+<hr />
+
+@if (ViewBag.Error != null)
+{
+    <div style="color:red;">
+        <strong>@ViewBag.Error</strong>
+    </div>
+}
+
+@if (Model != null)
+{
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <td><strong>ID</strong></td>
+            <td>@Model.id</td>
+        </tr>
+
+        <tr>
+            <td><strong>Nombre</strong></td>
+            <td>@Model.name</td>
+        </tr>
+
+        <tr>
+            <td><strong>Altura</strong></td>
+            <td>@Model.height</td>
+        </tr>
+
+        <tr>
+            <td><strong>Peso</strong></td>
+            <td>@Model.weight</td>
+        </tr>
+
+    </table>
+}
